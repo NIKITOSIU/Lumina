@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumina Arquitectura & Diseño | Bogotá, Colombia</title>
+  <meta name="description" content="Estudio de arquitectura contemporánea en Bogotá. Diseño bioclimático, estética minimalista y funcionalidad absoluta. Donde la luz y el espacio convergen." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/src/styles/reset.css" />
+  <link rel="stylesheet" href="/src/styles/variables.css" />
+  <link rel="stylesheet" href="/src/styles/global.css" />
+  <link rel="stylesheet" href="/src/styles/components.css" />
+  <link rel="stylesheet" href="/src/styles/pages.css" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader__content">
+      <div class="preloader__monogram">L</div>
+      <div class="preloader__counter">0%</div>
+    </div>
+  </div>
+
+  <!-- ===== CUSTOM CURSOR ===== -->
+  <div id="custom-cursor" class="custom-cursor"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="navbar__inner">
+      <a href="#/" class="navbar__logo" data-link>Lumina</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="navbar__menu" id="nav-menu">
+        <li><a href="#/" class="navbar__link" data-link>Inicio</a></li>
+        <li><a href="#/estudio" class="navbar__link" data-link>Estudio</a></li>
+        <li><a href="#/servicios" class="navbar__link" data-link>Servicios</a></li>
+        <li><a href="#/contacto" class="navbar__link btn btn--nav" data-link>Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== PAGE CONTAINER ===== -->
+  <main id="page-container" class="page-container"></main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Lumina</span>
+        <p class="footer__tagline">Donde la luz y el espacio convergen.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#/" data-link>Inicio</a>
+        <a href="#/estudio" data-link>Estudio</a>
+        <a href="#/servicios" data-link>Servicios</a>
+        <a href="#/contacto" data-link>Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <p>hola@luminaarquitectura.com.co</p>
+        <p>+57 601 555 0192</p>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Lumina Arquitectura & Diseño. Bogotá, Colombia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Entry JS -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

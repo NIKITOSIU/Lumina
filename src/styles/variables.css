@@ -1,0 +1,53 @@
+/* ===== DESIGN SYSTEM VARIABLES ===== */
+:root {
+  /* Colors */
+  --color-fondo-principal: #E8E8E8;
+  --color-fondo-secundario: #FFFFFF;
+  --color-texto-principal: #1A2530;
+  --color-acento: #C68B59;
+  --color-acento-hover: #B07A4A;
+  --color-acento-light: rgba(198, 139, 89, 0.15);
+  --color-overlay: rgba(26, 37, 48, 0.85);
+  --color-border: rgba(26, 37, 48, 0.08);
+  --color-border-input: rgba(26, 37, 48, 0.3);
+
+  /* Typography */
+  --font-titulos: 'Montserrat', sans-serif;
+  --font-cuerpo: 'Open Sans', sans-serif;
+
+  /* Font Sizes - Fluid */
+  --fs-display: clamp(3rem, 6vw, 6rem);
+  --fs-h1: clamp(2.5rem, 5vw, 4.5rem);
+  --fs-h2: clamp(1.8rem, 3.5vw, 3rem);
+  --fs-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --fs-body: clamp(0.95rem, 1.2vw, 1.125rem);
+  --fs-small: clamp(0.8rem, 1vw, 0.9rem);
+  --fs-nav: 0.8rem;
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+  --space-section: clamp(80px, 12vw, 160px);
+
+  /* Layout */
+  --max-width: 1400px;
+  --nav-height: 80px;
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --transition-fast: 0.3s var(--ease-in-out);
+  --transition-medium: 0.5s var(--ease-out-expo);
+  --transition-slow: 0.8s var(--ease-out-expo);
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-content: 10;
+  --z-nav: 100;
+  --z-overlay: 500;
+  --z-preloader: 1000;
+  --z-cursor: 9999;
+}
